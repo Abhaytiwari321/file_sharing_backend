@@ -1,0 +1,21 @@
+Upload a File
+
+POST http://localhost:5000/api/upload
+ with
+ body --> form-data 
+ key = file and type = (file)
+ upload file from computer 
+
+Response: { fileUrl, accessToken }
+
+
+
+Access with Token
+
+GET http://localhost:5000/api/download
+ with 
+ header --> Authorization: <token>
+
+Response: secure link if token is valid
+
+
